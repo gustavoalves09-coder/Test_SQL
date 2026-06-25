@@ -1,10 +1,10 @@
 create table copa_do_mundo (
-  id sertal primary key not null,
+  id serial primary key not null,
   selecao text,
   valor_de_mercado int,
   ranking_fifa int,
   artilheiro text,
-  grupo_da_copa verchar (1)
+  grupo_da_copa varchar (1)
 );
 --Chave Primaria: Identificador unico de uma tabela. Essa informação não pode se repetir em nenhum momento--
 --Chave Estrangeiro: é a chave primaria que é referenciada em outra tabela--
